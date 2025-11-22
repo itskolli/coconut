@@ -52,6 +52,10 @@
             padding: 1.5rem;
             margin-top: 1rem;
         }
+
+        #pestDetailsContainer img {
+          width: 200px;
+        }
     </style>
 </head>
 <body class="bg-gray-50">
@@ -88,7 +92,7 @@
 
         <!-- Introduction -->
         <section id="intro" class="mb-12">
-            <h1 class="text-4xl font-bold text-green-900 mb-4">A Newbie's Guide to Coconut Farming (South India)</h1>
+            <h1 class="text-4xl font-bold text-green-900 mb-4">Guide to Coconut Farming (South India)</h1>
             <p class="text-lg text-gray-700">
                 Welcome! This interactive guide provides a step-by-step overview of coconut cultivation, from preparing your field to managing pests. Use the navigation above to jump to a specific topic or scroll down to follow the complete process. All recommendations are tailored for typical conditions in Southern India.
             </p>
@@ -395,7 +399,7 @@
             const pestData = {
                 "rhino": {
                     name: "Rhinoceros Beetle",
-                    image: "https://placehold.co/600x400/e2e8f0/334155?text=Rhinoceros+Beetle+Symptom",
+                    image: ["/images/rhinoceros_beetle.jpg", "/images/rhino_symptom.jpg"],
                     symptoms: [
                         "Characteristic 'V' or 'diamond' shaped cuts on the leaves (fronds) as they unfurl.",
                         "Holes bored into the central crown or soft tissues at the base of the leaves.",
@@ -406,11 +410,14 @@
                         "<strong>Traps:</strong> Set up pheromone traps (1 per 2 Acres) to attract and trap adult beetles.",
                         "<strong>Mechanical:</strong> Manually remove beetles from the crown using a long, hooked metal rod.",
                         "Keep the field clean and destroy any nearby decaying organic matter or manure heaps, which are breeding sites."
+                    ],
+                    external_links: [
+                        { text: "Rhinoceros Beetle", url: "https://agritech.tnau.ac.in/crop_protection/coconut/crop_prot_crop_insect_oil_coconut_1.html" }
                     ]
                 },
                 "weevil": {
                     name: "Red Palm Weevil",
-                    image: "https://placehold.co/600x400/e2e8f0/334155?text=Red+Palm+Weevil+Symptom",
+                    image: ["/images/red_palm_weevil.jpg", "/images/red_palm_weevil_symptom.jpg"],
                     symptoms: [
                         "This is a hidden killer. Often, no external symptoms are visible until the palm is severely damaged.",
                         "Yellowing and wilting of the central leaves (spindle).",
@@ -423,11 +430,14 @@
                         "<strong>Pheromone Traps:</strong> Set up pheromone traps (1 per Acre) to monitor and mass-trap adult weevils.",
                         "<strong>Stem Injection:</strong> If an infestation is detected early, inject the stem with an approved systemic insecticide (consult local agricultural office).",
                         "Severely infested palms should be cut down and completely destroyed (burned) to prevent the pests from spreading."
+                    ],
+                    external_links: [
+                        { text: "Red Palm Weevil", url: "https://agritech.tnau.ac.in/crop_protection/coconut/crop_prot_crop_insect_oil_coconut_3.html" }
                     ]
                 },
                 "budrot": {
                     name: "Bud Rot (Phytophthora palmivora)",
-                    image: "https://placehold.co/600x400/e2e8f0/334155?text=Bud+Rot+Symptom",
+                    image: ["https://placehold.co/600x400/e2e8f0/334155?text=Bud+Rot+Symptom"],
                     symptoms: [
                         "The central-most leaf (spindle leaf) turns yellow, then brown, and wilts.",
                         "The spindle leaf can be easily pulled out, and its base will be rotten and have a foul smell.",
@@ -438,11 +448,14 @@
                         "<strong>Prevention:</strong> Ensure good field drainage to avoid waterlogging. Apply Bordeaux mixture (1%) to the crown of all palms as a prophylactic spray before the monsoon.",
                         "<strong>Early Stage:</strong> Remove all affected rotten tissues from the crown and apply Bordeaux paste. Protect the treated area from rain.",
                         "<strong>Advanced Stage:</strong> Once the bud is completely dead, the palm cannot be saved. It should be cut down and burned to reduce the spread of the disease."
+                    ],
+                    external_links: [
+                        { text: "Bud Rot (Phytophthora palmivora)", url: "https://agritech.tnau.ac.in/crop_protection/coconut_diseases_2.html" }
                     ]
                 },
                 "leafrot": {
                     name: "Leaf Rot",
-                    image: "https://placehold.co/600x400/e2e8f0/334155?text=Leaf+Rot+Symptom",
+                    image: ["https://placehold.co/600x400/e2e8f0/334155?text=Leaf+Rot+Symptom"],
                     symptoms: [
                         "Blackening and rotting of the tips and margins of individual leaflets, often on younger fronds.",
                         "The affected leaflets become brittle and break off, giving the frond a 'fan' like or 'frayed' appearance.",
@@ -453,11 +466,14 @@
                         "<strong>Pruning:</strong> In the early stages, cut and remove the affected fronds and burn them.",
                         "<strong>Fungicide:</strong> Spray the crown and affected leaves with a copper fungicide like Bordeaux mixture (1%) or a commercial copper oxychloride solution.",
                         "Improve field drainage and manage palm nutrient levels to increase plant resilience."
+                    ],
+                     external_links: [
+                        { text: "Leaf Rot", url: "https://agritech.tnau.ac.in/crop_protection/coconut_diseases_6.html" }
                     ]
                 },
                 "eriophyid": {
                     name: "Eriophyid Mite",
-                    image: "https://placehold.co/600x400/e2e8f0/334155?text=Eriophyid+Mite+Symptom",
+                    image: ["https://placehold.co/600x400/e2e8f0/334155?text=Eriophyid+Mite+Symptom"],
                     symptoms: [
                         "These mites are microscopic and infest young, developing coconuts (buttons).",
                         "They feed on the tissue under the perianth (the cap of the nut).",
@@ -469,6 +485,9 @@
                         "<strong>Neem Oil:</strong> Spraying the young bunches with a neem oil and garlic emulsion (2% neem oil) is an effective organic control.",
                         "<strong>Miticides:</strong> Consult your local agricultural office for recommended chemical miticides if the infestation is severe. Spraying must be targeted at young bunches (2-6 months old).",
                         "<strong>Nutrient Management:</strong> Proper fertilization, especially Potassium (K), can increase the palm's tolerance to mite damage."
+                    ],
+                    external_links: [
+                        { text: "Eriophyid Mite", url: "https://agritech.tnau.ac.in/crop_protection/coconut/crop_prot_crop_insect_oil_coconut_2.html" }
                     ]
                 }
             };
@@ -482,12 +501,18 @@
 
                 const symptomList = data.symptoms.map(s => `<li>${s}</li>`).join('');
                 const controlList = data.control.map(c => `<li>${c}</li>`).join('');
+                // Render external links (if any) as a 'Further Reading' section
+                const externalLinksHtml = (data.external_links && data.external_links.length) ? `
+                    <h4 class="text-lg font-semibold text-green-700 mb-2 mt-4">Further Reading:</h4>
+                    <ul class="list-disc list-inside space-y-2 text-blue-700 mb-6">
+                        ${data.external_links.map(link => `<li><a href="${link.url}" target="_blank" rel="noopener noreferrer" class="underline">${link.text}</a></li>`).join('')}
+                    </ul>
+                ` : '';
 
                 pestDetailsContainer.innerHTML = `
                     <h3 class="text-2xl font-semibold text-gray-900 mb-4">${data.name}</h3>
                     <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-                        <div>
-                            <img src="${data.image}" alt="Symptom of ${data.name}" class="rounded-lg shadow-md w-full object-cover mb-4">
+                        <div style="display: flex;">${data.image.map((img) => `<img src="${img}" class="rounded-lg shadow-md w-full object-cover mb-4">`)}
                         </div>
                         <div>
                             <h4 class="text-lg font-semibold text-green-700 mb-2">Symptoms to Look For:</h4>
@@ -498,6 +523,7 @@
                             <ul class="list-disc list-inside space-y-2 text-gray-700">
                                 ${controlList}
                             </ul>
+                            ${externalLinksHtml}
                         </div>
                     </div>
                 `;
